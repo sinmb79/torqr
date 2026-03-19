@@ -1,0 +1,9 @@
+node_modules/
+artifacts/
+cache/
+coverage/
+*.log
+.env
+.env.*
+torqr_cowork_prompt.md
+Torqr_Master_Plan.docx
